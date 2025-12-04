@@ -1,9 +1,9 @@
 ## Tech stack
--React (JSX)
--JavaScript
--Basic CSS
--vite
--React Router, useContext
+- React (JSX)
+- JavaScript
+- Basic CSS
+- vite
+- React Router, useContext
 
 ## Objective
 -Practice retrieving API calls via async function
