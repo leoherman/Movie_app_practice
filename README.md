@@ -1,5 +1,6 @@
 ## Tech stack
 -React (JSX)
+-JavaScript
 -Basic CSS
 -vite
 -React Router, useContext
